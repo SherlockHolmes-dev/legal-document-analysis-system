@@ -1,0 +1,74 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792]
+   /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+
+4 0 obj
+<< /Length 890 >>
+stream
+BT
+/F1 16 Tf
+50 740 Td
+(SAMPLE NON-DISCLOSURE AGREEMENT) Tj
+/F1 11 Tf
+0 -30 Td
+(This Non-Disclosure Agreement is entered into as of January 1, 2025) Tj
+0 -20 Td
+(between Company A and Company B.) Tj
+0 -30 Td
+(Section 1: Confidential Information) Tj
+0 -20 Td
+(Each party agrees to hold in strict confidence all Confidential) Tj
+0 -15 Td
+(Information disclosed by the other party for a period of 3 years.) Tj
+0 -30 Td
+(Section 2: Obligations) Tj
+0 -20 Td
+(The Receiving Party shall not disclose any Confidential Information) Tj
+0 -15 Td
+(to any third party without prior written consent.) Tj
+0 -30 Td
+(Section 3: Termination) Tj
+0 -20 Td
+(Either party may terminate this Agreement with 30 days written notice.) Tj
+0 -30 Td
+(Section 4: Indemnification) Tj
+0 -20 Td
+(The Receiving Party shall indemnify the Disclosing Party against) Tj
+0 -15 Td
+(all losses arising from unauthorized disclosure without any cap.) Tj
+0 -30 Td
+(Section 5: Governing Law) Tj
+0 -20 Td
+(This Agreement shall be governed by the laws of California.) Tj
+ET
+endstream
+endobj
+
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000266 00000 n 
+0000001208 00000 n 
+
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1281
+%%EOF
